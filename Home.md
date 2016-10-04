@@ -1,4 +1,15 @@
-Welcome to the SnowplowFunnelVisualization wiki!
+![uniandes_logo](https://www.google.com.co/imgres?imgurl=http%3A%2F%2Ffisicalabsinvestigacion.uniandes.edu.co%2FImagenes%2Flogo_uniandes.jpg&imgrefurl=http%3A%2F%2Ffisicalabsinvestigacion.uniandes.edu.co%2F&docid=jzwPZD-Ao3QdrM&tbnid=UUcWCYXMba2uLM%3A&w=640&h=256&bih=662&biw=1366&ved=0ahUKEwiZuv_bssDPAhVJmR4KHfoIBv8QMwglKAAwAA&iact=mrc&uact=8)
+### Ingeniería de Sistemas y Computación
+### Curso: ISIS 4822-VISUAL ANALYTICS 
+
+
+Adriana López  	a.lopezs@uniandes.edu.co   
+
+William Rojas  	w.rojas@uniandes.edu.co 
+
+Emilio Alvarado	ea.alvarado67@uniandes.edu.co   
+
+
 
 # Contenido
 
