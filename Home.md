@@ -109,12 +109,12 @@ Canales a emplear: Saturación de color teniendo en cuenta que se está analizan
 
 ###6.	Referencias y Bibliografía
 
-https://es.voicebunny.com/
-https://es.wikipedia.org/wiki/Embudo_de_ventas
-http://snowplowanalytics.com/
-https://github.com/snowplow/snowplow
-https://github.com/snowplow/snowplow/wiki/canonical-event-model 
-https://www.crcpress.com/Visualization-Analysis-and-Design/Munzner/p/book/9781466508910
+* https://es.voicebunny.com/
+* https://es.wikipedia.org/wiki/Embudo_de_ventas
+* http://snowplowanalytics.com/
+* https://github.com/snowplow/snowplow
+* https://github.com/snowplow/snowplow/wiki/canonical-event-model 
+* https://www.crcpress.com/Visualization-Analysis-and-Design/Munzner/p/book/9781466508910
 
 
 
