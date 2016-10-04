@@ -3,9 +3,9 @@ Welcome to the SnowplowFunnelVisualization wiki!
 # Contenido
 
 ## 1.	Conociendo al cliente	2
-## 1.1.	Quién es?	2
-## 1.2.	Cuál es su trabajo?	2
-## 1.3.	Qué herramientas utiliza?	2
+### 1.1.	Quién es?	2
+# 1.2.	Cuál es su trabajo?	2
+# 1.3.	Qué herramientas utiliza?	2
 ## 2.	Identificando la necesidad	2
 ## 2.1.	Cuáles son las tareas que le gustaría resolver?	2
 ## 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?	3
