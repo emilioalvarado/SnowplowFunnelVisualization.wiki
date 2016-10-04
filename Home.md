@@ -11,20 +11,20 @@
 ### 1.	Conociendo al cliente
 #### 1.1.	Quién es?	
 #### 1.2.	Cuál es su trabajo?
-### 1.3.	Qué herramientas utiliza?
+#### 1.3.	Qué herramientas utiliza?
 ### 2.	Identificando la necesidad
-### 2.1.	Cuáles son las tareas que le gustaría resolver?
-### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
-### 2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?
+#### 2.1.	Cuáles son las tareas que le gustaría resolver?
+#### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
+#### 2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?
 ### 3.	Entendiendo los datos
-### 3.1.	Naturaleza de los datos
-### 3.2.	Origen
-### 3.3.	Estructura
-### 3.4.	Confidencialidad
+#### 3.1.	Naturaleza de los datos
+#### 3.2.	Origen
+#### 3.3.	Estructura
+#### 3.4.	Confidencialidad
 ### 4.	Análisis What, Why and How
-### 4.1.	Abstracción de los datos (WHAT)
-### 4.2.	Abstracción de las tareas (WHY)
-### 4.3.	Modismo  (HOW)
+#### 4.1.	Abstracción de los datos (WHAT)
+#### 4.2.	Abstracción de las tareas (WHY)
+#### 4.3.	Modismo  (HOW)
 ### 5.	Mockup propuesto
 ### 6.	Referencias y Bibliografía
 
