@@ -46,13 +46,13 @@ Las herramientas utilizadas son: Google Analytics y Snowplow. Con Google Analyti
 ### 2.	Identificando la necesidad
 
 ### 2.1.	Cuáles son las tareas que le gustaría resolver?
-•	Navegación de los usuarios, pasos dados entre un punto y otro.
-•	Respuesta de los usuarios a los diferentes cambios realizados sobre la plataforma, que cambios son mejor aceptados. 
-•	Cuantas personas pasaron de un paso al siguiente, cuantas se devolvieron, cuantas se salieron en un punto específico y en que punto salen con mas frecuencia (tasas de avance y de salida).
-•	Mapeo de la información del punto anterior y visualización del tráfico en general.
-•	Puntos de mayor afluencia de usuarios y puntos de poca concurrencia.
-•	Clasificación de la información dado el tipo de usuario: anónimo o registrado.
-•	Cantidad de visitas antes de una compra.
+* •	Navegación de los usuarios, pasos dados entre un punto y otro.
+* •	Respuesta de los usuarios a los diferentes cambios realizados sobre la plataforma, que cambios son mejor aceptados. 
+* •	Cuantas personas pasaron de un paso al siguiente, cuantas se devolvieron, cuantas se salieron en un punto específico y en que punto salen con mas frecuencia (tasas de avance y de salida).
+* •	Mapeo de la información del punto anterior y visualización del tráfico en general.
+* •	Puntos de mayor afluencia de usuarios y puntos de poca concurrencia.
+* •	Clasificación de la información dado el tipo de usuario: anónimo o registrado.
+* •	Cantidad de visitas antes de una compra.
 ### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
 Entre las tareas socializadas por el cliente, se enfatizó en la posibilidad de poder realizar comparaciones en el tiempo que ayuden a descubrir patrones y comportamientos de navegación de sus usuarios (insights), y como esto podría darle un valor agregado al poder enfocar sus esfuerzo sobre estrategias enfocadas en estos hallazgos.
 ###2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?
@@ -74,17 +74,17 @@ En una primera instancia y en consenso con el cliente, los datos de identificaci
 ###4.1.	Abstracción de los datos (WHAT)
 Tipo de Dataset: Tabla, donde cada ítem representa un registro de visita, y cada atributo representa los diferentes datos que se almacenan de dicha visita.
 Tipos de datos:
-•	Identificador del usuario: cuantitativo, secuencial
-•	Página visitada: categórico
-•	Fecha-hora de la visita: cuantitativo, secuencial
-•	Identificador de la sesión: cuantitativo, secuencial
+* •	Identificador del usuario: cuantitativo, secuencial
+* •	Página visitada: categórico
+* •	Fecha-hora de la visita: cuantitativo, secuencial
+* •	Identificador de la sesión: cuantitativo, secuencial
 Se trata de una tabla de datos con atributos categóricos, ordenados como es el caso de la fecha y hora de la visita de cada usuario, así como el tipo de evento,  y no ordenados como la identificación de la página  a la cual ingresa
 ###4.2.	Abstracción de las tareas (WHY)
-Tarea1: Descubrir la tasa de conversión de los visitantes de su página para identificar el % de aquellos que llegan a efectuar la adquisición de uno de sus productos. Acciones: Tendencias y características.
-Tarea2: El cliente requiere poder comparar el comportamiento de los visitantes de su página WEB entre dos períodos de tiempo definidos por el analista de la información, sin que éste tiempo esté limitado a un rango específico. Acciones: Tendencias y características.
-Tarea3: El cliente requiere poder identificar el impacto de un cambio en la búsqueda de su página en la tasa de conversión de  los visitantes. Acciones: Correlación y dependencia entre los cambios y la tasa de conversión de los visitantes a la página Web.
-Tarea4: El cliente requiere poder identificar en qué punto de la visita a su página el visitante abandona más a menudo la búsqueda. Acciones: Tendencias y características.
-Tarea5: El cliente requiere poder resumir cuántos usuarios visitan su página antes de hacer la compra. Acciones: Tendencias y características.
+**Tarea1:** Descubrir la tasa de conversión de los visitantes de su página para identificar el % de aquellos que llegan a efectuar la adquisición de uno de sus productos. Acciones: Tendencias y características.
+**Tarea2:** El cliente requiere poder comparar el comportamiento de los visitantes de su página WEB entre dos períodos de tiempo definidos por el analista de la información, sin que éste tiempo esté limitado a un rango específico. Acciones: Tendencias y características.
+**Tarea3:** El cliente requiere poder identificar el impacto de un cambio en la búsqueda de su página en la tasa de conversión de  los visitantes. Acciones: Correlación y dependencia entre los cambios y la tasa de conversión de los visitantes a la página Web.
+**Tarea4:** El cliente requiere poder identificar en qué punto de la visita a su página el visitante abandona más a menudo la búsqueda. Acciones: Tendencias y características.
+**Tarea5:** El cliente requiere poder resumir cuántos usuarios visitan su página antes de hacer la compra. Acciones: Tendencias y características.
 
 ###4.3.	Modismo  (HOW)
 Tarea1: Agregar los datos sobre cada uno de los eventos de los visitantes a la página con el fin de determinar la tasa de conversión.
@@ -96,6 +96,7 @@ Tarea5: Seleccionar aquellos clientes que visitan la página antes de hacer una 
 Canales a emplear: Saturación de color teniendo en cuenta que se está analizando el cambio de una variable categórica a través del tiempo, posición que normalmente es definida para éste tipo de análisis asi: la parte superior el total de visitantes y en la parte más baja los clientes fidelizados.
 
 ###5.	Mockup propuesto
+
 
 ###6.	Referencias y Bibliografía
 
