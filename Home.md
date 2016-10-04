@@ -75,8 +75,9 @@ En una primera instancia y en consenso con el cliente, los datos de identificaci
 ###4.	Análisis What, Why and How
 
 ###4.1.	Abstracción de los datos (WHAT)
-Tipo de Dataset: Tabla, donde cada ítem representa un registro de visita, y cada atributo representa los diferentes datos que se almacenan de dicha visita.
-Tipos de datos:
+**Tipo de Dataset: **Tabla, donde cada ítem representa un registro de visita, y cada atributo representa los diferentes datos que se almacenan de dicha visita.
+
+**Tipos de datos:**
 * Identificador del usuario: cuantitativo, secuencial
 * Página visitada: categórico
 * Fecha-hora de la visita: cuantitativo, secuencial
