@@ -1,4 +1,4 @@
-![uniandes_logo](https://www.google.com.co/imgres?imgurl=http%3A%2F%2Ffisicalabsinvestigacion.uniandes.edu.co%2FImagenes%2Flogo_uniandes.jpg&imgrefurl=http%3A%2F%2Ffisicalabsinvestigacion.uniandes.edu.co%2F&docid=jzwPZD-Ao3QdrM&tbnid=UUcWCYXMba2uLM%3A&w=640&h=256&bih=662&biw=1366&ved=0ahUKEwiZuv_bssDPAhVJmR4KHfoIBv8QMwglKAAwAA&iact=mrc&uact=8)
+![uniandes_logo](https://www.google.com.co/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwijhZm-s8DPAhUEkh4KHfUUB0wQjRwIBw&url=http%3A%2F%2Fmariolasernacev.blogspot.com%2F&psig=AFQjCNHAquOKPBT2fc0Ui3ZieWpLCnEZqg&ust=1475644619569414)
 ### Ingeniería de Sistemas y Computación
 ### Curso: ISIS 4822-VISUAL ANALYTICS 
 
@@ -11,27 +11,27 @@ Emilio Alvarado	ea.alvarado67@uniandes.edu.co
 
 
 
-# Contenido
+## Contenido
 
-## 1.	Conociendo al cliente	2
-### 1.1.	Quién es?	2
-# 1.2.	Cuál es su trabajo?	2
-# 1.3.	Qué herramientas utiliza?	2
-## 2.	Identificando la necesidad	2
-## 2.1.	Cuáles son las tareas que le gustaría resolver?	2
-## 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?	3
-## 2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?	3
-## 3.	Entendiendo los datos	3
-## 3.1.	Naturaleza de los datos	3
-## 3.2.	Origen	3
-## 3.3.	Estructura	3
-## 3.4.	Confidencialidad	3
-## 4.	Análisis What, Why and How	4
-## 4.1.	Abstracción de los datos (WHAT)	4
-## 4.2.	Abstracción de las tareas (WHY)	4
-## 4.3.	Modismo  (HOW)	4
-## 5.	Mockup propuesto	5
-## 6.	Referencias y Bibliografía	5
+### 1.	Conociendo al cliente
+### 1.1.	Quién es?	
+### 1.2.	Cuál es su trabajo?
+### 1.3.	Qué herramientas utiliza?
+### 2.	Identificando la necesidad
+### 2.1.	Cuáles son las tareas que le gustaría resolver?
+### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
+### 2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?
+### 3.	Entendiendo los datos
+### 3.1.	Naturaleza de los datos
+### 3.2.	Origen
+### 3.3.	Estructura
+### 3.4.	Confidencialidad
+### 4.	Análisis What, Why and How
+### 4.1.	Abstracción de los datos (WHAT)
+### 4.2.	Abstracción de las tareas (WHY)
+### 4.3.	Modismo  (HOW)
+### 5.	Mockup propuesto
+### 6.	Referencias y Bibliografía
 
 
  
