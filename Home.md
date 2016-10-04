@@ -2,8 +2,8 @@
 ### Ingeniería de Sistemas y Computación
 ### Curso: ISIS 4822-VISUAL ANALYTICS 
 ### Proyecto Final
-Adriana López  	a.lopezs@uniandes.edu.co   
-William Rojas  	w.rojas@uniandes.edu.co 
+Adriana López  	a.lopezs@uniandes.edu.co
+William Rojas  	w.rojas@uniandes.edu.co
 Emilio Alvarado	ea.alvarado67@uniandes.edu.co   
 
 ## Contenido
