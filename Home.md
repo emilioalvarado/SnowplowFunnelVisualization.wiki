@@ -77,16 +77,22 @@ En una primera instancia y en consenso con el cliente, los datos de identificaci
 ###4.1.	Abstracción de los datos (WHAT)
 Tipo de Dataset: Tabla, donde cada ítem representa un registro de visita, y cada atributo representa los diferentes datos que se almacenan de dicha visita.
 Tipos de datos:
-* •	Identificador del usuario: cuantitativo, secuencial
-* •	Página visitada: categórico
-* •	Fecha-hora de la visita: cuantitativo, secuencial
-* •	Identificador de la sesión: cuantitativo, secuencial
+* Identificador del usuario: cuantitativo, secuencial
+* Página visitada: categórico
+* Fecha-hora de la visita: cuantitativo, secuencial
+* Identificador de la sesión: cuantitativo, secuencial
 Se trata de una tabla de datos con atributos categóricos, ordenados como es el caso de la fecha y hora de la visita de cada usuario, así como el tipo de evento,  y no ordenados como la identificación de la página  a la cual ingresa
+
 ###4.2.	Abstracción de las tareas (WHY)
+
 **Tarea1:** Descubrir la tasa de conversión de los visitantes de su página para identificar el % de aquellos que llegan a efectuar la adquisición de uno de sus productos. Acciones: Tendencias y características.
+
 **Tarea2:** El cliente requiere poder comparar el comportamiento de los visitantes de su página WEB entre dos períodos de tiempo definidos por el analista de la información, sin que éste tiempo esté limitado a un rango específico. Acciones: Tendencias y características.
+
 **Tarea3:** El cliente requiere poder identificar el impacto de un cambio en la búsqueda de su página en la tasa de conversión de  los visitantes. Acciones: Correlación y dependencia entre los cambios y la tasa de conversión de los visitantes a la página Web.
+
 **Tarea4:** El cliente requiere poder identificar en qué punto de la visita a su página el visitante abandona más a menudo la búsqueda. Acciones: Tendencias y características.
+
 **Tarea5:** El cliente requiere poder resumir cuántos usuarios visitan su página antes de hacer la compra. Acciones: Tendencias y características.
 
 ###4.3.	Modismo  (HOW)
