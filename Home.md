@@ -93,7 +93,7 @@ Se trata de una tabla de datos con atributos categóricos, ordenados como es el 
 
 **Tarea3:** **Comparar** el comportamiento de los visitantes del sitio web entre dos períodos de tiempo definidos por el usuario.
 
-**Tarea4:** **Navegar **(_browse_) a través de los datos de visitas al sitio web para **descubrir ** la **correlación** y el impacto (feature) en la tasa de conversión de  los visitantes a partir de un cambio aplicado el sitio web de la compañía. 
+**Tarea4:** **Navegar** (_browse_) a través de los datos de visitas al sitio web para **descubrir** la **correlación** y el impacto (feature) en la tasa de conversión de  los visitantes a partir de un cambio aplicado el sitio web de la compañía. 
 
 **Tarea5:** **Localizar**(_locate_) en qué punto (_feature_) del funnel de venta los usuarios abandonan la búsqueda con mayor frecuencia.
 
