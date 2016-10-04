@@ -30,7 +30,7 @@
 
 
  
-### 1.	Conociendo al cliente
+## 1.	Conociendo al cliente
  
 ### 1.1.	Quién es?
 Voicebunny.com es una compañía de generación de contenidos digitales enmarcada en el segmento de grabaciones de audio de locutores profesionales. Su objetivo es conectar a los clientes que requieren voces de alta calidad profesional con los dueños de dichas voces. Dentro de sus servicios se encuentran: la búsqueda y contratación de locutores, la solicitud de audición y selección de locutores, la postulación de proyectos de corta duración y la postulación de proyectos de grabación de gran escala.
@@ -43,21 +43,24 @@ Nuestro cliente está a cargo de la analítica del sitio web de la organización
 ### 1.3.	Qué herramientas utiliza?
 Las herramientas utilizadas son: Google Analytics y Snowplow. Con Google Analytics obtienen información de tráfico del sitio e información estándar; con Snowplow adicionalmente pueden almacenar los datos de navegación para análisis posterior, teniendo en cuenta análisis de datos históricos.
 
-### 2.	Identificando la necesidad
+## 2.	Identificando la necesidad
 
 ### 2.1.	Cuáles son las tareas que le gustaría resolver?
-* •	Navegación de los usuarios, pasos dados entre un punto y otro.
-* •	Respuesta de los usuarios a los diferentes cambios realizados sobre la plataforma, que cambios son mejor aceptados. 
-* •	Cuantas personas pasaron de un paso al siguiente, cuantas se devolvieron, cuantas se salieron en un punto específico y en que punto salen con mas frecuencia (tasas de avance y de salida).
-* •	Mapeo de la información del punto anterior y visualización del tráfico en general.
-* •	Puntos de mayor afluencia de usuarios y puntos de poca concurrencia.
-* •	Clasificación de la información dado el tipo de usuario: anónimo o registrado.
-* •	Cantidad de visitas antes de una compra.
+* Navegación de los usuarios, pasos dados entre un punto y otro.
+* Respuesta de los usuarios a los diferentes cambios realizados sobre la plataforma, que cambios son mejor aceptados. 
+* Cuantas personas pasaron de un paso al siguiente, cuantas se devolvieron, cuantas se salieron en un punto específico y en que punto salen con mas frecuencia (tasas de avance y de salida).
+* Mapeo de la información del punto anterior y visualización del tráfico en general.
+* Puntos de mayor afluencia de usuarios y puntos de poca concurrencia.
+* Clasificación de la información dado el tipo de usuario: anónimo o registrado.
+* Cantidad de visitas antes de una compra.
+
 ### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
 Entre las tareas socializadas por el cliente, se enfatizó en la posibilidad de poder realizar comparaciones en el tiempo que ayuden a descubrir patrones y comportamientos de navegación de sus usuarios (insights), y como esto podría darle un valor agregado al poder enfocar sus esfuerzo sobre estrategias enfocadas en estos hallazgos.
+
 ###2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?
 Con las herramientas que posee actualmente el cliente no le ha sido posible realizar comparaciones a través del tiempo de la información que posee, ha tenido limitaciones para poder trabajar con esa información histórica que guarda, dado que cada vez que realiza una nueva configuración en la herramienta (google analytics), su análisis empieza a ejecutarse en ese instante.
-###3.	Entendiendo los datos
+
+##3.	Entendiendo los datos
 
 ###3.1.	Naturaleza de los datos
 Los datos con los cuales trabajaremos y para los cuales propondremos una visualización son básicamente registros de tráfico de navegación sobre una página web específica (https://es.voicebunny.com ) con información detallada de ésta, tal como páginas vistas por un usuario, tiempos de conexión, url de origen, sesión, id, hora, fecha, tipo de evento, etc.
