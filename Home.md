@@ -86,15 +86,17 @@ Se trata de una tabla de datos con atributos categóricos, ordenados como es el 
 
 ###4.2.	Abstracción de las tareas (WHY)
 
-**Tarea1:** Descubrir la tasa de conversión de los visitantes de su página para identificar el % de aquellos que llegan a efectuar la adquisición de uno de sus productos. Acciones: Tendencias y características.
+**Tarea1:** **Presentar** la **distribución** de las visitas en el funnel de ventas de la compañía./
+**Tarea1:** **Presentar** la **distribución** de las visitas de los usuarios en el sitio web de la compañía a través del tiempo.
 
-**Tarea2:** El cliente requiere poder comparar el comportamiento de los visitantes de su página WEB entre dos períodos de tiempo definidos por el analista de la información, sin que éste tiempo esté limitado a un rango específico. Acciones: Tendencias y características.
+**Tarea 2:** **Identificar** la tasa de conversión (_feature_) de los visitantes al sitio web de la compañía (el % de aquellos usuarios que llegan a efectuar la adquisición de uno de sus productos).
 
-**Tarea3:** El cliente requiere poder identificar el impacto de un cambio en la búsqueda de su página en la tasa de conversión de  los visitantes. Acciones: Correlación y dependencia entre los cambios y la tasa de conversión de los visitantes a la página Web.
+**Tarea3:** **Comparar** el comportamiento de los visitantes del sitio web entre dos períodos de tiempo definidos por el usuario.
 
-**Tarea4:** El cliente requiere poder identificar en qué punto de la visita a su página el visitante abandona más a menudo la búsqueda. Acciones: Tendencias y características.
+**Tarea4:** **Navegar **(_browse_) a través de los datos de visitas al sitio web para **descubrir ** la **correlación** y el impacto (feature) en la tasa de conversión de  los visitantes a partir de un cambio aplicado el sitio web de la compañía. 
 
-**Tarea5:** El cliente requiere poder resumir cuántos usuarios visitan su página antes de hacer la compra. Acciones: Tendencias y características.
+**Tarea5:** **Localizar**(_locate_) en qué punto (_feature_) del funnel de venta los usuarios abandonan la búsqueda con mayor frecuencia.
+
 
 ###4.3.	Modismo  (HOW)
 Tarea1: Agregar los datos sobre cada uno de los eventos de los visitantes a la página con el fin de determinar la tasa de conversión.
