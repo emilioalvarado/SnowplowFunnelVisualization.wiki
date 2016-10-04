@@ -55,7 +55,7 @@ Las herramientas utilizadas son: Google Analytics y Snowplow. Con Google Analyti
 * Cantidad de visitas antes de una compra.
 
 ### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
-Entre las tareas socializadas por el cliente, se enfatizó en la posibilidad de poder realizar comparaciones en el tiempo que ayuden a descubrir patrones y comportamientos de navegación de sus usuarios (insights), y como esto podría darle un valor agregado al poder enfocar sus esfuerzo sobre estrategias enfocadas en estos hallazgos.
+Entre las tareas socializadas por el cliente, se enfatizó en la posibilidad de poder realizar comparaciones en el tiempo que ayuden a descubrir patrones y comportamientos de navegación de sus usuarios (insights), y como esto podría darle un valor agregado al poder enfocar sus esfuerzos sobre estrategias dirigidas a mejorar el funnel de ventas y la experiencia de usuario.
 
 ###2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?
 Con las herramientas que posee actualmente el cliente no le ha sido posible realizar comparaciones a través del tiempo de la información que posee, ha tenido limitaciones para poder trabajar con esa información histórica que guarda, dado que cada vez que realiza una nueva configuración en la herramienta (google analytics), su análisis empieza a ejecutarse en ese instante.
@@ -82,20 +82,21 @@ En una primera instancia y en consenso con el cliente, los datos de identificaci
 * Página visitada: categórico
 * Fecha-hora de la visita: cuantitativo, secuencial
 * Identificador de la sesión: cuantitativo, secuencial
-Se trata de una tabla de datos con atributos categóricos, ordenados como es el caso de la fecha y hora de la visita de cada usuario, así como el tipo de evento,  y no ordenados como la identificación de la página  a la cual ingresa
+Se trata de una tabla de datos con atributos cuantitativos ordenados como es el caso de la fecha y hora de la visita de cada usuario, así como el tipo de evento,  y no ordenados como la identificación de las páginas web.
 
 ###4.2.	Abstracción de las tareas (WHY)
 
-**Tarea1:** **Presentar** la **distribución** de las visitas en el funnel de ventas de la compañía./
 **Tarea1:** **Presentar** la **distribución** de las visitas de los usuarios en el sitio web de la compañía a través del tiempo.
 
-**Tarea 2:** **Identificar** la tasa de conversión (_feature_) de los visitantes al sitio web de la compañía (el % de aquellos usuarios que llegan a efectuar la adquisición de uno de sus productos).
+**Tarea 2:** **Identificar** la tasa de conversión (_feature_) de los visitantes al sitio web de la compañía (el % de aquellos usuarios que llegan a efectuar la adquisición de uno de los productos).
 
-**Tarea3:** **Comparar** el comportamiento de los visitantes del sitio web entre dos períodos de tiempo definidos por el usuario.
+**Tarea3:** **Derivar** un conjunto de datos a partir del filtro realizado, generando un dataset de tipo árbol donde cobra importancia el path de navegación del usuario.
 
-**Tarea4:** **Navegar** (_browse_) a través de los datos de visitas al sitio web para **descubrir** la **correlación** y el impacto (feature) en la tasa de conversión de  los visitantes a partir de un cambio aplicado el sitio web de la compañía. 
+**Tarea4:** **Comparar** el comportamiento del funnel de ventas (_feature_) de los visitantes del sitio web entre dos períodos de tiempo definidos por el usuario.
 
-**Tarea5:** **Localizar**(_locate_) en qué punto (_feature_) del funnel de venta los usuarios abandonan la búsqueda con mayor frecuencia.
+**Tarea5:** **Navegar** (_browse_) a través de los datos de visitas al sitio web para **descubrir** la **correlación** y el impacto (_feature_) en la tasa de conversión de  los visitantes a partir de un cambio aplicado en el sitio web de la compañía. 
+
+**Tarea6:** **Identificar** en qué página (_feature_) del funnel de venta los usuarios abandonan la búsqueda con mayor frecuencia.
 
 
 ###4.3.	Modismo  (HOW)
