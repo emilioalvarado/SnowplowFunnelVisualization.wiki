@@ -9,8 +9,8 @@
 ## Contenido
 
 ### 1.	Conociendo al cliente
-### 1.1.	Quién es?	
-### 1.2.	Cuál es su trabajo?
+#### 1.1.	Quién es?	
+#### 1.2.	Cuál es su trabajo?
 ### 1.3.	Qué herramientas utiliza?
 ### 2.	Identificando la necesidad
 ### 2.1.	Cuáles son las tareas que le gustaría resolver?
