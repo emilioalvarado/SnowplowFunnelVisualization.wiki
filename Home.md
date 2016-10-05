@@ -110,7 +110,7 @@ Canales a emplear: Saturación de color teniendo en cuenta que se está analizan
 
 ###5.	Mockup propuesto
 
-![https://drive.google.com/file/d/0B4YkS5NdSeRHTkVrTExpVFBjOFU/view?usp=sharing](mockup)
+![SmowPlow mockup](https://drive.google.com/file/d/0B4YkS5NdSeRHTkVrTExpVFBjOFU/view?usp=sharing)
 
 ###6.	Referencias y Bibliografía
 
