@@ -75,14 +75,14 @@ En una primera instancia y en consenso con el cliente, los datos de identificaci
 ###4.	Análisis What, Why and How
 
 ###4.1.	Abstracción de los datos (WHAT)
-**Tipo de Dataset: **Tabla, donde cada ítem representa un registro de visita, y cada atributo representa los diferentes datos que se almacenan de dicha visita.
+**Tipo de Dataset:** Tabla, donde cada ítem (fila) representa un registro de visita, y cada atributo (columna) representa los diferentes datos que se almacenan de dicha visita.
 
 **Tipos de datos:**
 * Identificador del usuario: cuantitativo, secuencial
 * Página visitada: categórico
 * Fecha-hora de la visita: cuantitativo, secuencial
 * Identificador de la sesión: cuantitativo, secuencial
-Se trata de una tabla de datos con atributos cuantitativos ordenados como es el caso de la fecha y hora de la visita de cada usuario, así como el tipo de evento,  y no ordenados como la identificación de las páginas web.
+Se trata de una tabla de datos con atributos cuantitativos ordenados como es el caso de la fecha y hora de la visita de cada usuario, el identificador del usuario, el identificador de la sesión y el tipo de evento; y con atributos categóricos no ordenados como la identificación de las páginas web. La disposición de los datos es estática, teniendo en cuenta que se tomarán de una base de datos a una fecha de corte establecida.
 
 ###4.2.	Abstracción de las tareas (WHY)
 
@@ -100,17 +100,31 @@ Se trata de una tabla de datos con atributos cuantitativos ordenados como es el 
 
 
 ###4.3.	Modismo  (HOW)
-Tarea1: Agregar los datos sobre cada uno de los eventos de los visitantes a la página con el fin de determinar la tasa de conversión.
-Tarea2: Filtrar  dos períodos de tiempo diferentes definidos por el analista de la información, con el fin de analizar el comportamiento de los visitantes de su página WEB en el rango seleccionado, que puedan verse en la misma visualización para realizar la  comparación.
-Tarea3: Partición de los datos con le fin de identificar el punto en el cual se hace un cambio en la búsqueda y su impacto en la tasa de conversión.
-Tarea4: Separar los datos de aquellos visitantes dependiendo del punto en el cual abandonan la página con el fin de poder identificar el punto en el cual se presentan más abandonos.
-Tarea5: Seleccionar aquellos clientes que visitan la página antes de hacer una compra.
 
-Canales a emplear: Saturación de color teniendo en cuenta que se está analizando el cambio de una variable categórica a través del tiempo, posición que normalmente es definida para éste tipo de análisis asi: la parte superior el total de visitantes y en la parte más baja los clientes fidelizados.
+La visualización sugerida está compuesta por varios modismos, los cuales se describen a continuación:
+
+En primera instancia se presenta una visualización general del tráfico del sitio web que utiliza el concepto de overview, en ésta se usa como marca el punto y como canales la posición horizontal (que representa el tiempo en el eje X, de izquierda a derecha) la posición vertical (que representa el número de visitas en un día-hora dado), el color (que identifica la página web analizada). Adicionalmente estos puntos están agrupados a través de la conexión por medio de líneas, indicando que los puntos conectados corresponden al número de visitas de la misma página en diferentes momentos en el tiempo. En esta visualización (visualización # 1) se expresan (express) los datos cuantitativos (tiempo y número de visitas) y se ordenan temporalmente en el eje horizontal; y los datos categóricos se separan (separate) diferenciándolos con líneas (puntos conectados) que emplean tonos de color diferente. De esta manera se soporta la Tarea 1.
+
+Este primer modismo está encadenado con los demás elementos de la visualización, de tal manera que el resultado de la interacción produce cambios en las demás visualizaciones.
+
+La siguiente parte está conformada por la visualización de dos funnel de ventas (visualización # 2), los cuales representan el ‘embudo’ que relaciona el comportamiento del número de visitas recibidas a través del sitio web y cómo éstas se van dirigiendo por medio de diferentes páginas web hacia el sitio de compra final por parte del usuario, incluyendo el conteo de visitas en cada punto del proceso. 
+
+Antes de describir la visualización del funnel debemos mencionar que viene acompañada por una tabla con el detalle del comportamiento del mismo, que contiene la página visitada (‘tipo de visita’), la cantidad de visitas y el porcentaje de cada una sobre el total. Esta tabla soporta la Tarea 2.
+
+La visualización del funnel intenta representar el embudo de ventas, esta es la razón por la que las barras en el diagrama aparecen centradas, para aprovechar una característica preatentiva asociada al entendimiento que el usuario tiene de un embudo (en esta visualización vamos a enmarcar las barras en un marco que ilustra un embudo). Aquí se usa como marca la línea y como canal la posición vertical (indicando las páginas visitadas en la ruta del proceso de compra), en sentido descendente de arriba hacia abajo; y la longitud (indicando el % de visitas por página). También se usa el canal de saturación de color para representar el avance en las páginas hacia el punto de compra. En esta visualización se expresan los datos cuantitativos de porcentaje de visitas, y se ordenan de acuerdo a las páginas que representan el proceso de navegación y compra.
+
+Como se indicó anteriormente, la interacción en la primera visualización genera modificaciones en las demás. Es así como la primera soporta el filtro por rangos de tiempo, de tal manera que los datos de tráfico pertenecientes al filtro conforman (derivan) un nuevo dataset en donde prima la secuencia de visitas hacia las páginas que conforman el proceso de compra, por tal razón el dataset generado tiene características de árbol, dada la jerarquía y orden de páginas  que llevan al punto de compra final (hojas del árbol). Estos elementos soportan la Tarea 3.
+
+A partir de la selección de dos periodos de tiempo utilizando el filtro de la visualización # 1, es posible obtener dos set de datos para generar la visualización de doble funnel de la segunda parte (visualización # 2). En ésta es posible comparar la tasa de conversión de cada período de tiempo, así como el comportamiento de cada funnel en cada una de las páginas del proceso de venta (barras del diagrama). Estos elementos soportan la Tarea 4.
+
+En la parte inferior izquierda aparece la visualización # 3, que corresponde al comportamiento de las visitas en las páginas web que participan del proceso de venta (únicamente las que pertenecen al funnel). Esta gráfica se actualiza a partir de los filtros anteriormente descritos, y permite al usuario realizar la navegación sobre estos datos específicos para descubrir insights asociados al comportamiento del funnel y las visitas de las páginas, en relación con ajustes que se le hicieron al sitio web en un periodo de tiempo determinado y que el cliente conoce (estos cambios no aparecen reflejados en los datos). Estos elementos soportan la Tarea 5. Esta visualización utiliza el modismo descrito en la visualización # 1, salvo que contiene únicamente las páginas que participan en el proceso de venta.
+
+Por último, en la parte inferior derecha se presenta la visualización # 4, que contiene aquellas páginas que representan las hojas del árbol, es decir, la página final en la que terminó el proceso de navegación del usuario. Esta visualización utiliza el modismo de barchart, donde la marca es la línea, y los canales la longitud (que indica el número de visitas) y el tono de color (que indica el atributo categórico de la página visitada por última vez en el proceso de compra). Los datos están expresados y ordenados de menor a mayor número de visitas. El propósito es identificar la página o páginas diferentes a la página de compra en la que el usuario finaliza su búsqueda y navegación por el sitio, sin finiquitar una compra efectiva. Estos elementos soportan la Tarea 6.
+
 
 ###5.	Mockup propuesto
 
-https://drive.google.com/file/d/0B4YkS5NdSeRHUVhuTENSTTc4bmc/view
+El mockup de la visualización propuesta se encuentra publicado en la siguiente ruta: https://drive.google.com/file/d/0B4YkS5NdSeRHUVhuTENSTTc4bmc/view
 
 ###6.	Referencias y Bibliografía
 
@@ -120,6 +134,4 @@ https://drive.google.com/file/d/0B4YkS5NdSeRHUVhuTENSTTc4bmc/view
 * https://github.com/snowplow/snowplow
 * https://github.com/snowplow/snowplow/wiki/canonical-event-model 
 * https://www.crcpress.com/Visualization-Analysis-and-Design/Munzner/p/book/9781466508910
-
-
 
