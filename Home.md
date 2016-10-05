@@ -110,8 +110,7 @@ Canales a emplear: Saturación de color teniendo en cuenta que se está analizan
 
 ###5.	Mockup propuesto
 
-![SnowPlowmockup](https://drive.google.com/file/d/0B4YkS5NdSeRHTkVrTExpVFBjOFU/view?usp=sharing)
-![uniandeslogo](http://www.uniandes.edu.co/templates/tmpl_uniandes/images/logo.png)
+![SnowPlowmockup](https://drive.google.com/file/d/0B4YkS5NdSeRHTkVrTExpVFBjOFU/view)
 
 ###6.	Referencias y Bibliografía
 
