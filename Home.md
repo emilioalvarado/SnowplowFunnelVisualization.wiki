@@ -142,21 +142,26 @@ El mockup de la visualización propuesta se encuentra publicado en la siguiente 
 FECHA EVENTO 
 **2016-09-18 **
 Identificación de temas asociados al proyecto: 
-1. Salesfunnelmanagement( ofunnelde ventas ) 
+
+1. Salesfunnelmanagement( ofunnelde ventas )
 2. GoogleAnalytics 
 3.Snowplow 
 4.Kissmetrics 
+
 **2016-09-19** 
 Revisión preliminar de literatura sobre los temas identificados 
+
 **2016-09-23 **
 Revisión de temas adicionales: la compañía del cliente y el modelo que utilizan 
 https://es.voicebunny.com/ 
 https://github.com/snowplow/snowplow/wiki/canonical-event-model 
+
 **2016-09-28** 
 Creación preguntas para entrevista al cliente 
 Envío de citación al cliente para entrevistainicial 
 **2016-09-29**
 El clientes contesta la citación, dando como opción para la entrevista la fecha 2016-10-03, en horas de la noche, via Google Hangouts.
+
 **2016-10-03 **
 Entrevista ProyectoVisualAnalyticsUniandes-SnowplowfunnelVis, en la cual se propusieron y lograron los siguiente objetivos:  
 ·                 obtener el contexto del negocio 
@@ -176,5 +181,6 @@ Realización primer informe:
 ·                 Caracterización de los datos 
 ·                 What& Why 
 ·                 Planteamiento de solución - how 
+
 **2016-10-04**
 Entrega de primer informe.
