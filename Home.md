@@ -139,48 +139,5 @@ El mockup de la visualización propuesta se encuentra publicado en la siguiente 
 
 ### 7. Bitácora de Eventos
 
-FECHA EVENTO 
-**2016-09-18 **
-Identificación de temas asociados al proyecto: 
+La bitácora del proyecto se encuentra publicada en el siguiente enlace: https://drive.google.com/file/d/0B4YkS5NdSeRHMU9xclRBNzVWRTg/view?usp=sharing
 
-1. Salesfunnelmanagement( ofunnelde ventas )
-2. GoogleAnalytics 
-3.Snowplow 
-4.Kissmetrics 
-
-**2016-09-19** 
-Revisión preliminar de literatura sobre los temas identificados 
-
-**2016-09-23 **
-Revisión de temas adicionales: la compañía del cliente y el modelo que utilizan 
-https://es.voicebunny.com/ 
-https://github.com/snowplow/snowplow/wiki/canonical-event-model 
-
-**2016-09-28** 
-Creación preguntas para entrevista al cliente 
-Envío de citación al cliente para entrevistainicial 
-**2016-09-29**
-El clientes contesta la citación, dando como opción para la entrevista la fecha 2016-10-03, en horas de la noche, via Google Hangouts.
-
-**2016-10-03 **
-Entrevista ProyectoVisualAnalyticsUniandes-SnowplowfunnelVis, en la cual se propusieron y lograron los siguiente objetivos:  
-·                 obtener el contexto del negocio 
-·                 identificar las principales necesidades del cliente 
-·                 tener un primer entendimiento de los datos 
- 
-Duraciónaproximada: una hora. 
-Participantes:  
-·                 Adriana López (Mine) 
-·                 William Rojas (Mine) 
-·                 Emilio Alvarado (Mine) 
-·                 Carlos Rodríguez (ChiefDataScientist) 
-·                 Abelardo Duarte (ChiefofBunnyFulfillment)  
- 
-**2016-10-03**
-Realización primer informe:  
-·                 Caracterización de los datos 
-·                 What& Why 
-·                 Planteamiento de solución - how 
-
-**2016-10-04**
-Entrega de primer informe.
