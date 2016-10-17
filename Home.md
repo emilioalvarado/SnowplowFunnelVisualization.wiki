@@ -47,21 +47,24 @@ Las herramientas utilizadas son: Google Analytics y Snowplow. Con Google Analyti
 ## 2.	Identificando la necesidad
 
 ### 2.1.	Cuáles son las tareas que le gustaría resolver?
-* Navegación de los usuarios, pasos dados entre un punto y otro.
+* Análisis de los datos de navegación de los usuarios, pasos dados entre un punto y otro.
 * Respuesta de los usuarios a los diferentes cambios realizados sobre la plataforma, que cambios son mejor aceptados. 
-* Cuantas personas pasaron de un paso al siguiente, cuantas se devolvieron, cuantas se salieron en un punto específico y en que punto salen con mas frecuencia (tasas de avance y de salida).
+* Cuantas personas pasaron de un paso al siguiente, cuantas se devolvieron, cuantas se salieron en un punto específico y en que punto salen con más frecuencia (tasas de avance y de salida).
 * Mapeo de la información del punto anterior y visualización del tráfico en general.
 * Puntos de mayor afluencia de usuarios y puntos de poca concurrencia.
 * Clasificación de la información dado el tipo de usuario: anónimo o registrado.
 * Cantidad de visitas antes de una compra.
 * Comportamiento del funnel de venta en diferentes periodos de tiempo.
+* Descubrimiento de características relevantes en los datos de navegación que con las herramientas y visualizaciones actuales no han podido identificar.
 
 
 ### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
-Entre las tareas socializadas por el cliente, se enfatizó en la posibilidad de poder realizar comparaciones en el tiempo que ayuden a descubrir patrones y comportamientos de navegación de sus usuarios (insights), y cómo esto podría darle un valor agregado al poder enfocar sus esfuerzos sobre estrategias dirigidas a mejorar el funnel de ventas y la experiencia de usuario.
+Entre las tareas socializadas por el cliente, se enfatizó en las siguientes dos: 
+I. Descubrir características (features) relevantes en los datos de navegación, que les permita aprender del comportamiento de los clientes en su interacción con el sitio web, con el fin de obtener un valor agregado sobre las herramientas actuales en sus tareas de análisis para el direccionamiento de esfuerzos en el mejoramiento del funnel de ventas y la experiencia de usuario.
+II. Realizar comparaciones de los datos de navegación y del funnel de ventas en dos periodos de tiempo, permitiendo identificar diferencias en aspectos relevantes (tasa de conversión de usuarios, patrones y comportamientos de navegación) de la interacción en cada uno de esos periodos.
 
 ###2.3.	Qué tipo de tareas no puede realizar con las herramientas actuales?
-Con las herramientas que posee actualmente el cliente no le ha sido posible realizar comparaciones a través del tiempo de la información que posee, ha tenido limitaciones para poder trabajar con esa información histórica que guarda, dado que cada vez que realiza una nueva configuración en la herramienta (google analytics), su análisis empieza a ejecutarse en ese instante.
+Con las herramientas que posee actualmente el cliente no le ha sido posible realizar comparaciones a través del tiempo de la información que posee, ha tenido limitaciones para poder trabajar con la información histórica que almacena, dado que cada vez que realiza una nueva configuración en la herramienta (google analytics), el registro de la información comienza en ese instante, lo cual impide el aprovechamiento de los datos históricos para la nueva configuración.
 
 ##3.	Entendiendo los datos
 
@@ -72,8 +75,8 @@ La información proviene de una base de datos relacional, cuyos datos son genera
 ###3.3.	Estructura
 Los datos almacenados siguen el modelo canónico de eventos de SnowPlow, cuyo detalle se encuentra publicado en https://github.com/snowplow/snowplow/wiki/canonical-event-model. 
 En general y dada la naturaleza de la información tendremos datos con diferentes tipos de formatos: timestamp como la hora de conexión, varchar como la url, enteros como el id del usuario, entre otros. 
-En próximas comunicaciones con el cliente se nos dará acceso a las bases de datos que contienen la información, esto con el fin de iniciar una primera fase de conocimiento y análisis de los datos.
-Un punto importante manifestado por el cliente tiene que ver con la normalización de la información en relación al tiempo, es decir, los eventos se almancenan en el uso horario de cada cliente, por tanto es necesario posicionarlos todos en la misma codificación (GMT, por ejemplo).
+En próximas comunicaciones con el cliente se nos dará acceso a la base de datos que contiene la información, esto con el fin de iniciar una primera fase de conocimiento y análisis de los datos.
+Un punto importante manifestado por el cliente tiene que ver con la normalización de la información en relación al tiempo, es decir, los eventos se almacenan en el uso horario de cada cliente, por tanto es necesario posicionarlos todos en la misma codificación (GMT, por ejemplo).
 ###3.4.	Confidencialidad
 En una primera instancia y en consenso con el cliente, los datos de identificación de los usuarios serán objeto de tareas de ofuscación o enmascaramiento, sin afectar el insumo que se requiere para las tareas de análisis de los mismos. 
 ###4.	Análisis What, Why and How
@@ -87,7 +90,7 @@ En una primera instancia y en consenso con el cliente, los datos de identificaci
 * Identificador de la sesión: cuantitativo, secuencial
 Se trata de una tabla de datos con atributos cuantitativos ordenados como es el caso de la fecha y hora de la visita de cada usuario, el identificador del usuario, el identificador de la sesión y el tipo de evento; y con atributos categóricos no ordenados como la identificación de las páginas web. La disposición de los datos es estática, teniendo en cuenta que se tomarán de una base de datos a una fecha de corte establecida.
 
-###4.2.	Abstracción de las tareas (WHY)
+###4.2.	Abstracción de las tareas (WHY)... in process....
 
 **Tarea1:** **Presentar** la **distribución** de las visitas de los usuarios en el sitio web de la compañía a través del tiempo.
 
