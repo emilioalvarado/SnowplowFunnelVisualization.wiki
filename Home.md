@@ -56,6 +56,7 @@ Las herramientas utilizadas son: Google Analytics y Snowplow. Con Google Analyti
 * Cantidad de visitas antes de una compra.
 * Comportamiento del funnel de venta en diferentes periodos de tiempo.
 
+
 ### 2.2.	Cuáles de esas tareas representan el mayor impacto para la organización?
 Entre las tareas socializadas por el cliente, se enfatizó en la posibilidad de poder realizar comparaciones en el tiempo que ayuden a descubrir patrones y comportamientos de navegación de sus usuarios (insights), y cómo esto podría darle un valor agregado al poder enfocar sus esfuerzos sobre estrategias dirigidas a mejorar el funnel de ventas y la experiencia de usuario.
 
